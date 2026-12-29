@@ -39,7 +39,7 @@ Every incident moves through seven stages: Draft, Analysis, Contain, Eradicate, 
 | Dashboard | See urgent and overdue work, and open incidents |
 | Alert triage | Filter, search, sort, select several alerts, escalate, change the verdict or close |
 | Alert details | Use the section menu: overview, AI investigation, related alerts, observables, CIs, users and SLA tasks |
-| Security incidents | Opens on **My Incidents: Critical**. Switch views in the side menu, then search, sort, select or create incidents |
+| Security incidents | Opens on **My Incidents: Critical**. Switch views in the side menu, then search, sort, select or create incidents. Assign unassigned incidents to yourself |
 | Incident preview | Hover the info icon before the checkbox to see details, observables and activity without leaving the list. Edit fields, post a comment or open the incident |
 | Incident details | Use the tabs: details, investigation, response tasks, related records, reports, review, threat intelligence, relationship graph and MITRE mapping |
 | Otto | Work with it on the right, or expand it to a large window |
