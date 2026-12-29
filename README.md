@@ -16,6 +16,9 @@ flowchart LR
   A -->|Open| C[Alert details]
   B -->|Approve| D[Security incident]
   C -->|Approve and escalate| D
+  I[Incident list] -->|Hover the info icon| P[Incident preview]
+  I -->|Open| D
+  P -->|Open incident| D
   D --> E[Otto proposes a plan]
   E -->|Analyst approves| F[Otto runs the actions]
   F -->|Next stage| E
@@ -36,9 +39,12 @@ Every incident moves through seven stages: Draft, Analysis, Contain, Eradicate, 
 | Dashboard | See urgent and overdue work, and open incidents |
 | Alert triage | Filter, search, sort, select several alerts, escalate, change the verdict or close |
 | Alert details | Use the section menu: overview, AI investigation, related alerts, observables, CIs, users and SLA tasks |
-| Security incidents | Filter, search, sort and create incidents |
+| Security incidents | Filter, search, sort, select and create incidents |
+| Incident preview | Hover the info icon before the checkbox to see details, observables and activity without leaving the list. Edit fields, post a comment or open the incident |
 | Incident details | Use the tabs: details, investigation, response tasks, related records, reports, review, threat intelligence, relationship graph and MITRE mapping |
 | Otto | Work with it on the right, or expand it to a large window |
+
+![Incident preview open over the incident list](docs/preview.png)
 
 ![Alert triage with three alerts selected](docs/alerts.png)
 
@@ -48,7 +54,8 @@ Every incident moves through seven stages: Draft, Analysis, Contain, Eradicate, 
 
 1. In Alert triage, tick `ALRT10011000`, `ALRT10010997` and `ALRT10010993`, then choose **Summarize**.
 2. Open `ALRT10010947` and choose **Approve and escalate**.
-3. Open `SIR0200126`, choose **Approve and start analysis**, and approve each stage until it closes.
+3. In Security incidents, hover the info icon beside `SIR0200126` to preview it, then choose **Open incident**.
+4. Choose **Approve and start analysis**, and approve each stage until it closes.
 
 ## Good to know
 
